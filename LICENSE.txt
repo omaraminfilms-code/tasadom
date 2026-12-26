@@ -11,4 +11,5 @@ sold or used commercially without prior written permission from Omar Amin.
 - اسم ولوجو دريم بارك: ملك لأصحابه، ومستخدم هنا في نسخة تجريبية غير رسمية.
   The Dream Park name and logo belong to their owner.
 - three.js (MIT License), © three.js authors.
+- PeerJS (MIT License), © Michelle Bu, Eric Zhang and contributors.
 - Rakkas, Baloo Bhaijaan 2 (SIL Open Font License 1.1), © their authors.

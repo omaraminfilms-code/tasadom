@@ -1,5 +1,5 @@
 // Keeps the whole game on the phone, so it opens without internet after the first visit.
-const V = 'tasadom-0ab42a6522', FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
+const V = 'tasadom-a2fbac1bc3', FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('tasadom-') && x !== V).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 // The game page comes from the network when it answers quickly, so updates show on the first open; otherwise from the phone.
