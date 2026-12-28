@@ -8,8 +8,6 @@ No part of this game or its source code may be copied, modified, redistributed,
 sold or used commercially without prior written permission from Omar Amin.
 
 لا تشمل الحقوق دي / Not covered by this notice:
-- اسم ولوجو دريم بارك: ملك لأصحابه، ومستخدم هنا في نسخة تجريبية غير رسمية.
-  The Dream Park name and logo belong to their owner.
 - three.js (MIT License), © three.js authors.
 - PeerJS (MIT License), © Michelle Bu, Eric Zhang and contributors.
 - Rakkas, Cairo (SIL Open Font License 1.1), © their authors.
